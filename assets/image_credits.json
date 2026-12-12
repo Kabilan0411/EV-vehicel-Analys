@@ -1,0 +1,86 @@
+[
+  {
+    "key": "hero_red_ev",
+    "file": "assets/images/hero_red_ev.webp",
+    "static_url": "app/static/images/hero_red_ev.webp",
+    "width": 1600,
+    "height": 840,
+    "size_kb": 87.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Candy_Red_Tesla_Model_3_trimmed_2.jpg",
+    "photographer": "Candy Red Tesla Model 3.jpg: Steve Jurvetson derivative work: Smnt",
+    "license": "CC BY-SA 4.0",
+    "description": "Red electric sedan photograph for hero showcase"
+  },
+  {
+    "key": "ev_scooter",
+    "file": "assets/images/ev_scooter.webp",
+    "static_url": "app/static/images/ev_scooter.webp",
+    "width": 1200,
+    "height": 813,
+    "size_kb": 127.4,
+    "source_url": "https://commons.wikimedia.org/wiki/File:OLA_S1_Pro_Gen_1_Electric_Scooter.jpg",
+    "photographer": "SnapMeUp",
+    "license": "CC BY-SA 4.0",
+    "description": "Indian electric two-wheeler scooter"
+  },
+  {
+    "key": "ev_bus",
+    "file": "assets/images/ev_bus.webp",
+    "static_url": "app/static/images/ev_bus.webp",
+    "width": 1200,
+    "height": 675,
+    "size_kb": 84.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Olectra_-_BYD_Electric_Bus_Hyderabad_4.jpg",
+    "photographer": "LoveofZ",
+    "license": "CC BY-SA 4.0",
+    "description": "Indian electric transit bus (Hyderabad)"
+  },
+  {
+    "key": "texture_carbon",
+    "file": "assets/images/texture_carbon.webp",
+    "static_url": "app/static/images/texture_carbon.webp",
+    "width": 1000,
+    "height": 662,
+    "size_kb": 184.6,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carbon_fibre_weave.jpg",
+    "photographer": "Christine Twigg",
+    "license": "CC BY-SA 4.0",
+    "description": "Authentic woven carbon fibre texture"
+  },
+  {
+    "key": "texture_metal",
+    "file": "assets/images/texture_metal.webp",
+    "static_url": "app/static/images/texture_metal.webp",
+    "width": 1000,
+    "height": 564,
+    "size_kb": 80.9,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brushed_metal.jpg",
+    "photographer": "Gordeonbleu (talk)",
+    "license": "Public domain",
+    "description": "Authentic brushed metallic surface texture"
+  },
+  {
+    "key": "ev_charging",
+    "file": "assets/images/ev_charging.webp",
+    "static_url": "app/static/images/ev_charging.webp",
+    "width": 1200,
+    "height": 800,
+    "size_kb": 119.3,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Electric_Vehicle_Charging_Station.jpg",
+    "photographer": "Visitor7",
+    "license": "CC BY-SA 3.0",
+    "description": "Electric vehicle charging station"
+  },
+  {
+    "key": "ev_interior",
+    "file": "assets/images/ev_interior.webp",
+    "static_url": "app/static/images/ev_interior.webp",
+    "width": 1200,
+    "height": 801,
+    "size_kb": 70.5,
+    "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Model_3.jpg",
+    "photographer": "Leo Nguyen",
+    "license": "CC BY-SA 4.0",
+    "description": "Modern electric vehicle digital cockpit interior"
+  }
+]

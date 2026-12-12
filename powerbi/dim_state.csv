@@ -1,0 +1,35 @@
+state,region,total_units,active_classes,recent_12m_units,prior_12m_units,yoy_12m_pct,share_pct
+Uttar Pradesh,North,732074,17,288336,169825,69.78,20.37
+Maharashtra,West,401535,23,197230,145731,35.34,11.17
+Karnataka,South,315498,24,154447,102000,51.42,8.78
+Delhi,North,268538,15,74978,64433,16.37,7.47
+Rajasthan,North,228573,21,94834,81184,16.81,6.36
+Bihar,East,213465,15,91539,57744,58.53,5.94
+Tamil Nadu,South,206902,23,93128,68314,36.32,5.76
+Gujarat,West,176713,24,88518,73000,21.26,4.92
+Assam,Northeast,151917,14,61568,42010,46.56,4.23
+Kerala,South,133246,15,77281,43166,79.03,3.71
+Madhya Pradesh,Central,133182,14,69720,39356,77.15,3.71
+Odisha,East,86823,21,46174,29796,54.97,2.42
+Haryana,North,85250,20,31864,26786,18.96,2.37
+West Bengal,East,78112,18,23238,11598,100.36,2.17
+Andhra Pradesh,South,77356,21,30930,30177,2.5,2.15
+Chhattisgarh,Central,75275,21,38572,24123,59.9,2.09
+Uttarakhand,North,57606,12,16932,15997,5.84,1.6
+Punjab,North,49285,16,26918,14579,84.64,1.37
+Jharkhand,East,47871,14,21502,14377,49.56,1.33
+Tripura,Northeast,18346,8,6473,4273,51.49,0.51
+Goa,West,17382,17,9658,6176,56.38,0.48
+Jammu and Kashmir,North,16840,11,10397,4959,109.66,0.47
+Chandigarh,North,11453,12,6427,3106,106.92,0.32
+Puducherry,South,5139,12,2765,1588,74.12,0.14
+Himachal Pradesh,North,2886,18,1144,1068,7.12,0.08
+Manipur,Northeast,1284,8,342,418,-18.18,0.04
+DNH and DD,West,431,14,184,145,26.9,0.01
+Mizoram,Northeast,235,3,185,46,302.17,0.01
+Meghalaya,Northeast,208,7,134,48,179.17,0.01
+Andaman & Nicobar Island,South,202,10,29,23,26.09,0.01
+Ladakh,North,88,5,41,35,17.14,0.0
+Nagaland,Northeast,52,3,6,3,100.0,0.0
+Arunachal Pradesh,Northeast,40,3,28,2,1300.0,0.0
+Sikkim,Northeast,4,3,0,0,,0.0

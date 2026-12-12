@@ -1,0 +1,32 @@
+# Environments / caches
+venv/
+.venv/
+.venv312/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Secrets & local DB binary
+.env
+database/*.db
+
+# Data - never commit the Kaggle files or derived artifacts
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models and generated reports (regenerate with run_pipeline.py)
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+!reports/README.md
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+// DemandSense AI - Power BI DAX Measures
+// Paste into a dedicated `_Measures` table in Power BI Desktop
+
+Total EV Sales = SUM(fact_ev_sales[units])
+
+Forecast 12M Units = SUM(fact_ev_forecast[forecast_units])
+
+Active States = DISTINCTCOUNT(fact_ev_sales[state])
+
+YoY EV Growth % =
+VAR CurrSales = [Total EV Sales]
+VAR PrevSales = CALCULATE([Total EV Sales], DATEADD(dim_date[date], -1, YEAR))
+RETURN DIVIDE(CurrSales - PrevSales, PrevSales)
+
+MoM EV Growth % =
+VAR CurrSales = [Total EV Sales]
+VAR PrevSales = CALCULATE([Total EV Sales], DATEADD(dim_date[date], -1, MONTH))
+RETURN DIVIDE(CurrSales - PrevSales, PrevSales)
+
+2-Wheeler Share % =
+DIVIDE(
+    CALCULATE([Total EV Sales], dim_vehicle[vehicle_category] = "2-Wheelers"),
+    [Total EV Sales]
+)
+
+4-Wheeler Share % =
+DIVIDE(
+    CALCULATE([Total EV Sales], dim_vehicle[vehicle_category] = "4-Wheelers"),
+    [Total EV Sales]
+)
+
+Surge Alert Count =
+COUNTROWS(FILTER(fact_demand_risk, LEFT(fact_demand_risk[risk_flag], 12) = "Demand surge"))
