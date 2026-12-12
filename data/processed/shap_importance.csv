@@ -1,0 +1,30 @@
+feature,mean_abs_shap,value_shap_corr,group,description
+lag_6,105.45061528928298,0.9566632882936735,lag,EV units sold 6 months before target month
+rmean_3,99.81696963830609,0.9018184801701951,rolling,Mean monthly EV units over 3m ending 6m before target
+rmean_6,37.343600249815914,0.7927139804461177,rolling,Mean monthly EV units over 6m ending 6m before target
+rstd_12,31.485618814444248,0.8903593413991595,rolling,Std of monthly EV units over 12m ending 6m before target
+rstd_6,22.422591941499704,0.8654979417927394,rolling,Std of monthly EV units over 6m ending 6m before target
+lag_7,21.0536869650987,0.9033920535070309,lag,EV units sold 7 months before target month
+lag_18,17.387206226448917,-0.7913921838171589,lag,EV units sold 18 months before target month
+lag_12,13.962878195208486,0.8391762806481398,lag,EV units sold 12 months before target month
+lag_mean_yoy,13.865245581405109,0.9204653190271681,lag,Average of lag_12 and lag_24 (multi-year seasonal anchor)
+rmean_12,11.783266542398756,0.9346067809979615,rolling,Mean monthly EV units over 12m ending 6m before target
+series_age_months,10.081718359876248,0.1189725276052241,lifecycle,Months since the first non-zero EV sale in this series
+m_num,7.1611777896383915,0.05826962049845154,calendar,Sequential month index (captures secular EV adoption trend)
+rstd_3,6.858780308647153,-0.711274471134637,rolling,Std of monthly EV units over 3m ending 6m before target
+series_id_code,5.661167624222879,0.13944601625919834,identifier,Integer code of series_id
+lag_24,5.100976159080745,-0.091854114005619,lag,EV units sold 24 months before target month
+lag_yoy_ratio,4.530532462177109,0.1823136227765642,lag,Ratio (lag_12 + 1) / (lag_24 + 1) capturing prior annual pace
+vehicle_category_code,4.4753484839991575,-0.2552287708147969,identifier,Integer code of vehicle_category
+region_code,3.722372569961902,0.2661952495831785,identifier,Integer code of region
+month_sin,2.9730609602627105,0.19057300957578122,calendar,Cyclical sine encoding of month
+month_cos,2.8621994123253036,0.359664265188883,calendar,Cyclical cosine encoding of month
+month,2.7470194344429535,0.004628324181218353,calendar,Calendar month (1-12)
+vehicle_class_code,2.1386229657722424,-0.2123748815642909,identifier,Integer code of vehicle_class
+trend_ratio,2.065497936959834,0.0037098925206056964,rolling,rmean_3 / rmean_12 (acceleration before the 6m lag cutoff)
+vehicle_type_code,1.1665545933489232,-0.14423812769711156,identifier,Integer code of vehicle_type
+year,1.1648439215882143,,calendar,Calendar year
+state_code,0.5483828923460299,0.10258115535257835,identifier,Integer code of state
+quarter,0.25114069893324875,0.1138726327627498,calendar,Calendar quarter (1-4)
+is_fy_end,0.178967042094208,0.3941939896210103,calendar,1 in March (Indian fiscal year-end registration spike)
+is_festive_q4,0.011314101876362441,,calendar,1 in Oct-Dec (festive quarter)

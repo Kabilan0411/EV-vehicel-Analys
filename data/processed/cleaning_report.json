@@ -1,0 +1,14 @@
+{
+  "steps": [
+    "Checked 96,845 raw rows: merged 0 duplicate keys, zeroed 0 missing units, clipped 0 negative values.",
+    "Balanced monthly grid across 121 months x 1,760 series; filled 116,115 absent state-class-month cells with 0."
+  ],
+  "missing_before": [],
+  "duplicates_merged": 0,
+  "missing_units_zeroed": 0,
+  "negative_units_clipped": 0,
+  "n_months_grid": 121,
+  "n_series_total": 1760,
+  "sparse_months_filled_with_zero": 116115,
+  "total_units_after_cleaning": 3593811
+}

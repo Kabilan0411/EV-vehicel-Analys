@@ -10,22 +10,15 @@ __pycache__/
 .vscode/
 .idea/
 
-# Secrets & local DB binary
+# Secrets
 .env
-database/*.db
 
-# Data - never commit the Kaggle files or derived artifacts
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-
-# Models and generated reports (regenerate with run_pipeline.py)
-models/*
-!models/.gitkeep
-reports/*
-!reports/.gitkeep
-!reports/README.md
+# Include prebuilt EV dataset, processed artifacts, model, reports & SQLite DB for live Streamlit Cloud
+!data/raw/EV_Dataset.csv
+!data/processed/*
+!models/*
+!reports/*
+!database/ev_demandsense.db
 
 # OS
 .DS_Store

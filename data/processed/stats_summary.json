@@ -1,0 +1,150 @@
+{
+  "monthly_totals_stats": {
+    "count": 121,
+    "mean": 29700.9173553719,
+    "median": 10087.0,
+    "mode": 149.0,
+    "variance": 1853381214.976446,
+    "std": 43050.91421766146,
+    "min": 149.0,
+    "q1": 4004.0,
+    "q2": 10087.0,
+    "q3": 28146.0,
+    "iqr": 24142.0,
+    "max": 158131.0,
+    "skewness": 1.6285338627747532,
+    "kurtosis": 1.2592075256793516,
+    "cv": 1.4494809605560885
+  },
+  "monthly_totals_interpretation": "Monthly India EV Sales: median is 10,087.0 EV units vs mean 29,700.9 EV units; IQR spans 4,004.0 to 28,146.0 (spread 24,142.0). Distribution is right-skewed (high-adoption spikes pull the mean above the median) and highly variable (CV 1.45).",
+  "nonzero_cell_stats": {
+    "count": 14062,
+    "mean": 255.5689802304082,
+    "median": 12.0,
+    "mode": 1.0,
+    "variance": 1226944.8065279268,
+    "std": 1107.6754066638507,
+    "min": 1.0,
+    "q1": 2.0,
+    "q2": 12.0,
+    "q3": 82.0,
+    "iqr": 80.0,
+    "max": 20584.0,
+    "skewness": 9.4157049296871,
+    "kurtosis": 115.00329493975676,
+    "cv": 4.334154347156005
+  },
+  "normality_monthly_totals": {
+    "statistic": 38.47281008551771,
+    "p_value": 4.423188403030457e-09,
+    "is_normal_at_5pct": false,
+    "n": 121
+  },
+  "spearman_adoption_trend": {
+    "rho": 0.9373,
+    "p_value": 2.69552600768981e-56,
+    "direction": "upward"
+  },
+  "kruskal_by_vehicle_category": {
+    "h_stat": 40946.781,
+    "p_value": 0.0,
+    "significant_5pct": true,
+    "groups": [
+      {
+        "vehicle_category": "2-Wheelers",
+        "n_obs": 19239,
+        "mean": 93.98,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 1808105
+      },
+      {
+        "vehicle_category": "3-Wheelers",
+        "n_obs": 18029,
+        "mean": 89.87,
+        "median": 0.0,
+        "iqr": 3.0,
+        "total": 1620310
+      },
+      {
+        "vehicle_category": "4-Wheelers",
+        "n_obs": 10769,
+        "mean": 13.91,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 149775
+      },
+      {
+        "vehicle_category": "Others",
+        "n_obs": 149193,
+        "mean": 0.06,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 8612
+      },
+      {
+        "vehicle_category": "Bus",
+        "n_obs": 15730,
+        "mean": 0.45,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 7009
+      }
+    ]
+  },
+  "kruskal_by_region": {
+    "h_stat": 1534.225,
+    "p_value": 0.0,
+    "significant_5pct": true,
+    "groups": [
+      {
+        "region": "North",
+        "n_obs": 62073,
+        "mean": 23.4,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 1452593
+      },
+      {
+        "region": "South",
+        "n_obs": 41140,
+        "mean": 17.95,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 738343
+      },
+      {
+        "region": "West",
+        "n_obs": 29524,
+        "mean": 20.19,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 596061
+      },
+      {
+        "region": "East",
+        "n_obs": 26620,
+        "mean": 16.01,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 426271
+      },
+      {
+        "region": "Central",
+        "n_obs": 14399,
+        "mean": 14.48,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 208457
+      },
+      {
+        "region": "Northeast",
+        "n_obs": 39204,
+        "mean": 4.39,
+        "median": 0.0,
+        "iqr": 0.0,
+        "total": 172086
+      }
+    ]
+  }
+}
