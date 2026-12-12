@@ -20,7 +20,7 @@ End-to-end **India Electric Vehicle (EV) Demand Analytics, Statistical Profiling
 .venv312\Scripts\streamlit.exe run app.py
 
 # Launch FastAPI service (docs at http://127.0.0.1:8000/docs)
-.venv312\Scripts\uvicorn.exe api.main:app --reload
+https://ev-vehicel-analys-euamu5mtg8ujzsjrr2kfe4.streamlit.app
 
 # Run tests
 .venv312\Scripts\python.exe -m pytest -q
